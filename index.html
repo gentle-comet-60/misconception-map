@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Misconception Map — find the gap, not just the wrong answer</title>
+<meta name="description" content="A short diagnostic that maps which prerequisite concepts a learner is missing, names the misconception behind each wrong answer, and teaches the root cause first.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <p class="eyebrow">Diagnostic learning</p>
+  <h1>Misconception Map</h1>
+  <p class="lede">A wrong answer is a symptom. This five-minute diagnostic finds the
+  prerequisite concept underneath it, names the misconception, and teaches the
+  root cause first — then checks again.</p>
+</div></header>
+<main class="wrap">
+  <section aria-labelledby="topic-h">
+    <h2 id="topic-h">1. Choose a topic</h2>
+    <div id="topics" class="row"></div>
+  </section>
+  <section id="quiz" aria-labelledby="quiz-h" hidden>
+    <h2 id="quiz-h">2. Answer honestly — guessing is data too</h2>
+    <div id="questions"></div>
+    <button id="score-btn" type="button">Show my map</button>
+    <p id="quiz-error" class="error" role="alert"></p>
+  </section>
+  <section id="result" aria-labelledby="result-h" hidden>
+    <h2 id="result-h">3. Your map</h2>
+    <p id="score-line"></p>
+    <div id="map"></div>
+    <div id="misconceptions"></div>
+    <div id="teach" class="panel"></div>
+  </section>
+</main>
+<footer class="wrap muted"><p>Static site, no accounts, nothing leaves your browser.
+Built for ConstructEd 2026.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
