@@ -70,14 +70,20 @@ sees:
   short explanation and an immediate recheck question.
 
 The scoring, root-cause selection and recheck logic are pure functions in
-`logic.js`, covered by `tests/run-tests.mjs`. The site is static: no
-accounts, no tracking, nothing leaves the browser.
+`logic.js`, covered by `tests/run-tests.mjs`: 100 tests, all passing. They
+check the concept graph itself (prerequisites ordered, every concept
+probed, distinct choices and misconception notes), every question answered
+wrong on its own flagging its own concept, every concept failed in full
+becoming the reteach pick, secure/shaky/gap/untested scoring, reteach
+ordering when gaps tie or a foundation is only shaky, and recheck
+selection. The site is static: no accounts, no tracking, nothing leaves
+the browser.
 
 ## Run locally
 
 ```sh
 python3 -m http.server 8080
-node tests/run-tests.mjs
+node tests/run-tests.mjs   # 100 tests
 node evaluation/simulate-learners.mjs
 ```
 
